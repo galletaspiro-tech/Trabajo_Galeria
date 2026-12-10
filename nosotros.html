@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Galería Secreta</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="CSS/lista.css">
+
+</head>
+<body>
+
+    <nav class="navbar">
+    <a class="navbar__logo" href="index.html"><span>Galería</span>Secreta</a>
+    <ul class="nav__links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="servicio.html">Servicios</a></li>
+     <li><a href="equipo.html">Equipo de trabajo </a></li>
+      <li><a href="agendar.html">Agendar Trabajo </a></li>
+      <li><a href="nosotros.html">Nosotros  </a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a href="" class="nav__toggle">
+      <img src="images/list.svg" width="40" height="40">
+    </a>
+  </nav>
+ 
+
+    <div class="page-header">
+        <h2>Sobre Nosotros</h2>
+        <p>Conoce la esencia y el propósito detrás de Galería Secreta</p>
+    </div>
+
+    <section class="nosotros-section">
+        <div class="nosotros-container">
+            <div class="nosotros-historia">
+                <p>En <strong>Galería Secreta</strong> creemos que cada instante irrepetible merece conservarse con autenticidad, técnica y emoción. Nacimos como un espacio creativo dedicado a capturar recuerdos reales y ofrecer a creadores y clientes una plataforma confiable para gestionar, compartir y agendar proyectos fotográficos.</p>
+            </div>
+
+            <div class="valores-grid">
+                <div class="valor-card">
+                    <h3>Misión</h3>
+                    <p>Transformar momentos cotidianos y eventos especiales en recuerdos visuales de alta resolución que perduren toda la vida.</p>
+                </div>
+
+                <div class="valor-card">
+                    <h3>Visión</h3>
+                    <p>Ser un estudio y galería digital de referencia por nuestra creatividad, puntualidad en cada entrega y atención cercana.</p>
+                </div>
+
+                <div class="valor-card">
+                    <h3>Compromiso</h3>
+                    <p>Cuidar cada detalle desde que agendas tu sesión hasta la entrega final de tus fotografías en alta calidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!-- SECCIÓN DE CONTACTO -->
+<section id="contacto" class="contacto-section">
+    <div class="contenido-inner">
+        <h2>Contáctanos</h2>
+        <p style="color: #cbd5e1; margin-bottom: 30px;">¿Tienes dudas, cotizaciones o sugerencias? Escríbenos.</p>
+        
+        <form id="form-contacto" class="contact-form">
+            <div class="form-group">
+                <input type="text" id="contacto-nombre" name="nombre" placeholder="Tu Nombre" required>
+            </div>
+            <div class="form-group">
+                <input type="text" id="contacto-apellidos" name="apellidos" placeholder="Tus Apellidos" required>
+            </div>
+            <div class="form-group">
+                <select id="contacto-ocupacion" name="ocupacion" required>
+                    <option value="" disabled selected>Selecciona tu ocupación</option>
+                    <option value="estudiante">Estudiante</option>
+                    <option value="hogar">Del Hogar</option>
+                    <option value="inversionista">Inversionista</option>
+                    <option value="fotografo">Fotógrafo</option>
+                    <option value="otro">Otro</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <input type="email" id="contacto-correo" name="correo" placeholder="Tu Correo Electrónico" required>
+            </div>
+            <div class="form-group">
+                <textarea id="contacto-mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje" required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Enviar Mensaje</button>
+            <p id="contacto-estado" style="margin-top: 15px; text-align: center; font-weight: 600;"></p>
+        </form>
+    </div>
+</section>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">Galería<span>Secreta</span></div>
+            <p>Compartiendo los mejores momentos del mundo, una foto a la vez.</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Galería Secreta. Todos los derechos reservados.</p>
+            <p>Desarrollado por <strong>Maritza Contreras Salguero</strong></p>
+        </div>
+    </footer>
+
+</body>
+</html>
