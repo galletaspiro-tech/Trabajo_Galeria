@@ -272,3 +272,162 @@ body { font-family: "Segoe UI", Helvetica, sans-serif; color: #333; background: 
   .panel-header h3 { font-size: 1.8rem; }
   .btn-accion { padding: 16px 40px; font-size: 1rem; min-width: 180px; }
 }
+/* ===== NOSOTROS Y LISTA DE AGENDA ===== */
+.nosotros-section {
+    padding: 60px 20px;
+    background: #f8fafc;
+}
+
+.nosotros-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.nosotros-historia {
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    margin-bottom: 40px;
+    text-align: center;
+    color: #334155;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.valores-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.valor-card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    border-top: 4px solid #144fa1;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.valor-card h3 {
+    color: #0f172a;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.valor-card p {
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+#mensaje-estado {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.lista-agendados {
+    margin-top: 35px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 25px;
+}
+
+.lista-agendados h3 {
+    color: #0f172a;
+    margin-bottom: 15px;
+}
+
+.pedido-item {
+    background: #f8fafc;
+    border-left: 4px solid #144fa1;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    color: #334155;
+}
+/* ===== DISEÑO DE LA LISTA DE TRABAJOS AGENDADOS ===== */
+.lista-agendados {
+    max-width: 800px;
+    margin: 40px auto 0;
+    background: #ffffff;
+    padding: 30px 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.lista-agendados h3 {
+    color: #0f172a;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f1f5f9;
+}
+
+.pedido-item {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 5px solid #144fa1;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 14px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pedido-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(20, 79, 161, 0.08);
+}
+
+.pedido-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.pedido-cabecera strong {
+    color: #0f172a;
+    font-size: 1.05rem;
+}
+
+.badge-evento {
+    display: inline-block;
+    background: #e0e7ff;
+    color: #144fa1;
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-left: 6px;
+}
+
+.pedido-botones {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-eliminar-item,
+.btn-ver-desc {
+    border: none;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-family: inherit;
+}
+
+/* Botón Eliminar (Rojo suave que resalta al pasar el mouse) */
+.btn-eliminar-item {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
+
+.btn-eliminar-item:hover {
+    background-color: #dc2626;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25);
+}

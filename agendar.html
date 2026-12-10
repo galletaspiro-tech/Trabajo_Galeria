@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Trabajo - Galería Secreta</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="CSS/lista.css">
+</head>
+<body>
+    <nav class="navbar">
+        <a class="navbar__logo" href="index.html"><span>Galería</span>Secreta</a>
+        <ul class="nav__links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicio.html">Servicios</a></li>
+            <li><a href="equipo.html">Equipo de trabajo</a></li>
+            <li><a href="agendar.html">Agendar Trabajo</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <a href="" class="nav__toggle">
+            <img src="images/list.svg" width="40" height="40" alt="Menú">
+        </a>
+    </nav>
+
+    <section class="perfil-section">
+        <div class="perfil-container">
+            <div class="perfil-card">
+                <div class="perfil-header">
+                    <h2>Agendar Trabajo</h2>
+                    <p>Registra los detalles de tu sesión o pedido fotográfico</p>
+                </div>
+
+                <form id="form-agenda" class="perfil-form" novalidate>
+                    <div class="form-group">
+                        <label for="nombre">1. Nombre de la Persona *</label>
+                        <input type="text" id="nombre" placeholder="Ej. Ana López" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fechaPedido">2. Fecha de Pedido (Hoy) *</label>
+                            <input type="date" id="fechaPedido" readonly required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="fechaEntrega">3. Fecha de Entrega *</label>
+                            <input type="date" id="fechaEntrega" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="evento">4. Tipo de Evento (Paquete) *</label>
+                            <select id="evento" required>
+                                <option value="" data-precio="0" disabled selected>-- Selecciona un evento --</option>
+                                <option value="Boda" data-precio="12000">Boda ($12,000)</option>
+                                <option value="XV Años" data-precio="9500">XV Años ($9,500)</option>
+                                <option value="Bautizo" data-precio="4500">Bautizo ($4,500)</option>
+                                <option value="Primera Comunión" data-precio="4800">Primera Comunión ($4,800)</option>
+                                <option value="Graduación" data-precio="5500">Graduación ($5,500)</option>
+                                <option value="Sesión Casual / Retrato" data-precio="1800">Sesión Casual / Retrato ($1,800)</option>
+                                <option value="Sesión Familiar" data-precio="2500">Sesión Familiar ($2,500)</option>
+                                <option value="Baby Shower" data-precio="3500">Baby Shower ($3,500)</option>
+                                <option value="Aniversario" data-precio="3000">Aniversario ($3,000)</option>
+                                <option value="Evento Empresarial" data-precio="7000">Evento Empresarial ($7,000)</option>
+                                <option value="Cumpleaños Infantil" data-precio="3200">Cumpleaños Infantil ($3,200)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="precioTotal">5. Precio del Evento ($)</label>
+                            <input type="number" id="precioTotal" readonly value="0">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="anticipo">6. Anticipo ($) *</label>
+                            <input type="number" id="anticipo" min="0" step="0.01" placeholder="Ej. 500" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="estatus">7. Estatus *</label>
+                            <select id="estatus" required>
+                                <option value="" disabled selected>Selecciona un estatus...</option>
+                                <option value="Pendiente">Pendiente</option>
+                                <option value="En proceso">En proceso</option>
+                                <option value="Completado">Completado</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="descripcion">8. Descripción del Trabajo *</label>
+                        <textarea id="descripcion" placeholder="Tipo de sesión, locación, número de fotografías..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Guardar Trabajo</button>
+                    <p id="mensaje-estado"></p>
+                </form>
+            </div>
+
+            <div class="lista-agendados" style="margin-top: 50px;">
+                <h3>Trabajos Agendados</h3>
+                <div id="contenedor-pedidos"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto-section">
+        <div class="contenido-inner">
+            <h2>Contáctanos</h2>
+            <p style="color: #cbd5e1; margin-bottom: 30px;">¿Tienes dudas, cotizaciones o sugerencias? Escríbenos.</p>
+            
+            <form id="form-contacto" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="contacto-nombre" name="nombre" placeholder="Tu Nombre" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="contacto-apellidos" name="apellidos" placeholder="Tus Apellidos" required>
+                </div>
+                <div class="form-group">
+                    <select id="contacto-ocupacion" name="ocupacion" required>
+                        <option value="" disabled selected>Selecciona tu ocupación</option>
+                        <option value="estudiante">Estudiante</option>
+                        <option value="hogar">Del Hogar</option>
+                        <option value="inversionista">Inversionista</option>
+                        <option value="fotografo">Fotógrafo</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="contacto-correo" name="correo" placeholder="Tu Correo Electrónico" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="contacto-mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje" required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                <p id="contacto-estado" style="margin-top: 15px; text-align: center; font-weight: 600;"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-logo">Galería<span>Secreta</span></div>
+            <p>Compartiendo los mejores momentos del mundo, una foto a la vez.</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Galería Secreta. Todos los derechos reservados.</p>
+            <p>Desarrollado por <strong>Maritza Contreras Salguero</strong></p>
+        </div>
+    </footer>
+
+    <script src="./js/agendar1.js"></script>
+</body>
+</html>

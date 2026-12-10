@@ -1,0 +1,74 @@
+
+/* Botón Descripción (Azul a juego con tu botón Guardar Trabajo) */
+.btn-ver-desc {
+    background-color: #144fa1;
+    color: #ffffff;
+}
+.btn-eliminar-item {
+    background-color: #dc3526;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(20, 79, 161, 0.25);
+    border-radius: 0%;
+     text-align: center;
+}
+.btn-ver-desc:hover {
+    background-color: #266fdc;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(20, 79, 161, 0.25);
+    border-radius: 0%;
+    text-align: center;
+}
+/* ===== ESTILOS PARA NOSOTROS ===== */
+.nosotros-section {
+    padding: 60px 20px;
+    background: #f8fafc;
+}
+
+.nosotros-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.nosotros-historia {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    margin-bottom: 40px;
+    text-align: center;
+    color: #334155;
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+.valores-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.valor-card {
+    background: #ffffff;
+    padding: 32px 28px;
+    border-radius: 16px;
+    border-top: 4px solid #144fa1;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.valor-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(20, 79, 161, 0.14);
+}
+
+.valor-card h3 {
+    color: #0f172a;
+    margin-bottom: 12px;
+    font-size: 1.35rem;
+}
+
+.valor-card p {
+    color: #64748b;
+    font-size: 0.98rem;
+    line-height: 1.6;
+}
