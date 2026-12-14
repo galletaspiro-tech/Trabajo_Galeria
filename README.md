@@ -31,3 +31,7 @@
 3. Abrir en el navegador:
    ```text
    http://localhost/fotografia/
+   
+   ## Autor
+
+- **Maritza Contreras Salguero**
