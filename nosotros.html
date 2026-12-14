@@ -6,6 +6,7 @@
     <title>Nosotros - Galería Secreta</title>
     <link rel="stylesheet" href="CSS/styles.css">
     <link rel="stylesheet" href="CSS/lista.css">
+     <link rel="stylesheet" href="CSS/contacto.css">
 
 </head>
 <body>
@@ -19,6 +20,7 @@
       <li><a href="agendar.html">Agendar Trabajo </a></li>
       <li><a href="nosotros.html">Nosotros  </a></li>
       <li><a href="#contacto">Contacto</a></li>
+       <li><a href="#ubicacion">Ubicación</a></li>
     </ul>
     <a href="" class="nav__toggle">
       <img src="images/list.svg" width="40" height="40">
@@ -55,51 +57,80 @@
             </div>
         </div>
     </section>
-     <!-- SECCIÓN DE CONTACTO -->
-<section id="contacto" class="contacto-section">
-    <div class="contenido-inner">
-        <h2>Contáctanos</h2>
-        <p style="color: #cbd5e1; margin-bottom: 30px;">¿Tienes dudas, cotizaciones o sugerencias? Escríbenos.</p>
-        
-        <form id="form-contacto" class="contact-form">
-            <div class="form-group">
-                <input type="text" id="contacto-nombre" name="nombre" placeholder="Tu Nombre" required>
-            </div>
-            <div class="form-group">
-                <input type="text" id="contacto-apellidos" name="apellidos" placeholder="Tus Apellidos" required>
-            </div>
-            <div class="form-group">
-                <select id="contacto-ocupacion" name="ocupacion" required>
-                    <option value="" disabled selected>Selecciona tu ocupación</option>
-                    <option value="estudiante">Estudiante</option>
-                    <option value="hogar">Del Hogar</option>
-                    <option value="inversionista">Inversionista</option>
-                    <option value="fotografo">Fotógrafo</option>
-                    <option value="otro">Otro</option>
-                </select>
-            </div>
-            <div class="form-group">
-                <input type="email" id="contacto-correo" name="correo" placeholder="Tu Correo Electrónico" required>
-            </div>
-            <div class="form-group">
-                <textarea id="contacto-mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje" required></textarea>
-            </div>
-            <button type="submit" class="btn-submit">Enviar Mensaje</button>
-            <p id="contacto-estado" style="margin-top: 15px; text-align: center; font-weight: 600;"></p>
-        </form>
-    </div>
-</section>
+    <section id="ubicacion" class="ubicacion-section" style="padding: 50px 20px; background: #f8fafc; text-align: center;">
+  <div class="contenido-inner" style="max-width: 900px; margin: 0 auto;">
+    <h2 style="color: #0f172a; margin-bottom: 10px;">Nuestra Ubicación</h2>
+    <p style="color: #475569; margin-bottom: 25px;">Visítanos en nuestro estudio fotográfico para sesiones y asesorías personalizadas.</p>
 
-    <footer class="site-footer">
-        <div class="footer-content">
-            <div class="footer-logo">Galería<span>Secreta</span></div>
-            <p>Compartiendo los mejores momentos del mundo, una foto a la vez.</p>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Galería Secreta. Todos los derechos reservados.</p>
-            <p>Desarrollado por <strong>Maritza Contreras Salguero</strong></p>
-        </div>
-    </footer>
+    <div style="background: #ffffff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); text-align: left; display: flex; flex-wrap: wrap; gap: 20px; align-items: center;">
+      <div style="flex: 1; min-width: 260px;">
+        <h3 style="color: #1d63b8; margin-bottom: 10px;">Estudio Galería Secreta</h3>
+        <p style="color: #334155; margin-bottom: 8px;"><strong>Dirección:</strong> Av. Morelos #245, Col. Centro, Zacapu, Michoacán.</p>
+        <p style="color: #334155; margin-bottom: 8px;"><strong>Horario:</strong> Lunes a Sábado de 10:00 a.m. a 7:00 p.m.</p>
+        <p style="color: #334155;"><strong>Teléfono / WhatsApp:</strong> (436) 123-4567</p>
+      </div>
+
+      <div style="flex: 1.3; min-width: 280px;">
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-101.805%2C19.805%2C-101.775%2C19.825&amp;layer=mapnik&amp;marker=19.815%2C-101.790"
+          style="width: 100%; height: 220px; border: 1px solid #cbd5e1; border-radius: 8px;"
+          loading="lazy"
+          title="Mapa de ubicación Galería Secreta en Zacapu, Michoacán">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+     <section id="contacto" class="contacto-section">
+  <div class="contenido-inner">
+    <h2>Contáctanos</h2>
+    <p style="color: #cbd5e1; margin-bottom: 30px;">¿Quieres cotizar una sesión o resolver alguna duda? Escríbenos.</p>
+    
+    <form id="form-contacto" class="contact-form">
+      <div class="form-group">
+        <input type="text" id="contacto-nombre" name="nombre" placeholder="Tu Nombre Completo" required>
+      </div>
+      <div class="form-group">
+        <input type="email" id="contacto-correo" name="correo" placeholder="Tu Correo Electrónico" required>
+      </div>
+      <div class="form-group">
+        <input type="tel" id="contacto-telefono" name="telefono" placeholder="Tu Teléfono o WhatsApp (opcional)">
+      </div>
+      <div class="form-group">
+        <select id="contacto-asunto" name="asunto" required>
+          <option value="" disabled selected>¿En qué podemos ayudarte?</option>
+          <option value="cotizacion">Cotización de evento (Boda, XV Años, Bautizo...)</option>
+          <option value="sesion">Información sobre sesión fotográfica</option>
+          <option value="disponibilidad">Consultar disponibilidad de fecha</option>
+          <option value="duda">Duda general o sugerencia</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <textarea id="contacto-mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu evento, fecha aproximada o tus dudas..." required></textarea>
+      </div>
+      <button type="submit" class="btn-submit">Enviar Mensaje</button>
+      <p id="contacto-estado" style="margin-top: 15px; text-align: center; font-weight: 600;"></p>
+    </form>
+  </div>
+</section>
+ <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-logo">Galería<span>Secreta</span></div>
+      <p>Compartiendo los mejores momentos del mundo, una foto a la vez.</p>
+      <div class="social-links">
+        <a href="#" target="_blank"> Facebook</a>
+        <a href="#" target="_blank"> Instagram</a>
+        <a href="#" target="_blank"> Twitter</a>
+        <a href="#" target="_blank">Email</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Galería Secreta. Todos los derechos reservados.</p>
+      <p>Desarrollado por <strong></strong></p>
+    </div>
+  </footer>
+ <script src="./js/contacto.js"></script>
 
 </body>
 </html>

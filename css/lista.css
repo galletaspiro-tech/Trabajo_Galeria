@@ -1,74 +1,83 @@
-
-/* Botón Descripción (Azul a juego con tu botón Guardar Trabajo) */
-.btn-ver-desc {
-    background-color: #144fa1;
-    color: #ffffff;
-}
-.btn-eliminar-item {
-    background-color: #dc3526;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(20, 79, 161, 0.25);
-    border-radius: 0%;
-     text-align: center;
-}
-.btn-ver-desc:hover {
-    background-color: #266fdc;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(20, 79, 161, 0.25);
-    border-radius: 0%;
-    text-align: center;
-}
-/* ===== ESTILOS PARA NOSOTROS ===== */
-.nosotros-section {
-    padding: 60px 20px;
-    background: #f8fafc;
-}
-
-.nosotros-container {
-    max-width: 1100px;
+.perfil-container {
+    max-width: 1350px;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
 }
 
-.nosotros-historia {
+.perfil-card {
+    width: 100%;
+    max-width: 750px;
+}
+
+.registros {
+    width: 100%;
+    max-width: 1350px;
     background: #ffffff;
-    padding: 40px;
-    border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-    margin-bottom: 40px;
-    text-align: center;
-    color: #334155;
-    font-size: 1.08rem;
-    line-height: 1.8;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
 }
 
-.valores-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 24px;
+.registros h2 {
+    color: #1e293b;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
 }
 
-.valor-card {
-    background: #ffffff;
-    padding: 32px 28px;
-    border-radius: 16px;
-    border-top: 4px solid #144fa1;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+.tabla-scroll {
+    width: 100%;
+    overflow-x: visible;
 }
 
-.valor-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 12px 28px rgba(20, 79, 161, 0.14);
+.registros table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
 }
 
-.valor-card h3 {
-    color: #0f172a;
-    margin-bottom: 12px;
-    font-size: 1.35rem;
+.registros th {
+    background-color: #1d63b8;
+    color: #ffffff;
+    padding: 10px 8px;
+    text-align: left;
+    border: 1px solid #164e96;
+    white-space: nowrap;
 }
 
-.valor-card p {
-    color: #64748b;
-    font-size: 0.98rem;
-    line-height: 1.6;
+.registros td {
+    padding: 9px 8px;
+    border: 1px solid #cbd5e1;
+    color: #1e293b;
+}
+
+.registros td:nth-child(9) {
+    white-space: normal;
+    max-width: 240px;
+}
+
+.registros tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.registros tbody tr:hover {
+    background-color: #eff6ff;
+}
+
+.btn-eliminar {
+    background-color: #dc2626;
+    color: #ffffff;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.btn-eliminar:hover {
+    background-color: #b91c1c;
 }

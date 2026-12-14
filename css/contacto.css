@@ -1,0 +1,87 @@
+/* Todos los inputs, select y textarea de Contacto en blanco con letra negra */
+#contacto .contact-form .form-group input,
+#contacto .contact-form .form-group select,
+#contacto .contact-form .form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    background-color: #ffffff;
+    color: #0f172a;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    box-sizing: border-box;
+    outline: none;
+    display: block;
+}
+
+/* Altura y ancho completo para el cuadro de mensaje */
+#contacto .contact-form .form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Color gris oscuro legible para los textos de ejemplo (placeholders) */
+#contacto .contact-form .form-group input::placeholder,
+#contacto .contact-form .form-group textarea::placeholder {
+    color: #64748b;
+}
+
+/* Borde azul brillante cuando seleccionas un campo para escribir */
+#contacto .contact-form .form-group input:focus,
+#contacto .contact-form .form-group select:focus,
+#contacto .contact-form .form-group textarea:focus {
+    border-color: #1d63b8;
+}
+/* Diferenciar la sección de Contacto del Footer */
+.contacto-section {
+    background: linear-gradient(180deg, #162238 0%, #0f172a 100%);
+    border-top: 3px solid #1d63b8;
+    border-bottom: 1px solid #334155;
+    padding: 70px 20px;
+}
+
+/* Footer más oscuro y bien separado abajo */
+.site-footer {
+    background-color: #070b14;
+    padding-top: 50px;
+}
+@media (max-width: 850px) {
+    .navbar {
+        position: relative;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .nav__toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #ffffff;
+        padding: 4px;
+        border-radius: 6px;
+    }
+
+    .nav__toggle img {
+        width: 30px;
+        height: 30px;
+        display: block;
+    }
+
+    .nav__links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #111827;
+        padding: 15px 0;
+        margin-top: 12px;
+        border-top: 1px solid #334155;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .nav__links.activo {
+        display: flex;
+    }
+}

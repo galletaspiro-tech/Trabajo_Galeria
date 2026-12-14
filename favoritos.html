@@ -5,21 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Favoritos - Galería Secreta</title>
   <link rel="stylesheet" href="CSS/styles.css">
+   <link rel="stylesheet" href="CSS/contacto.css">
 </head>
 <body>
 
- <nav class="navbar">
+  <nav class="navbar">
     <a class="navbar__logo" href="index.html"><span>Galería</span>Secreta</a>
     <ul class="nav__links">
       <li><a href="index.html">Inicio</a></li>
       <li><a href="servicio.html">Servicios</a></li>
-     <li><a href="equipo.html">Equipo de trabajo </a></li>
-      <li><a href="agendar.html">Agendar Trabajo </a></li>
-      <li><a href="nosotros.html">Nosotros  </a></li>
+      <li><a href="equipo.html">Equipo de trabajo</a></li>
+      <li><a href="agendar.html">Agendar Trabajo</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
     <a href="" class="nav__toggle">
-      <img src="images/list.svg" width="40" height="40">
+      <img src="images/list.svg" width="40" height="40" alt="Menú">
     </a>
   </nav>
 
@@ -29,108 +30,324 @@
     <p>Tu colección personal de imágenes inspiradoras</p>
   </div>
 
-  <!-- SECCIÓN DE FAVORITOS -->
-  <section class="favoritos-section">
-    <div class="favoritos-container">
-      
-      <!-- Filtros -->
-      <div class="favoritos-filtros">
-        <h3>Filtrar por categoría</h3>
-        <div class="filtros-group">
-          <button class="filtro-btn active">Todos</button>
-          <button class="filtro-btn">Mascotas</button>
-          <button class="filtro-btn">Familia</button>
-          <button class="filtro-btn">Paisajes</button>
-          <button class="filtro-btn">Atardecer</button>
-        </div>
+  <!-- SECCIÓN DE FAVORITOS CON PESTAÑAS DESLIZABLES (SIN JS) -->
+  <section class="galeria-seccion" id="favoritos-galeria">
+    <div class="tabs-container">
+      <!-- Radios ocultos (mismo sistema que index.html) -->
+      <input type="radio" name="galeria-tabs" id="gtab1" checked>
+      <input type="radio" name="galeria-tabs" id="gtab2">
+      <input type="radio" name="galeria-tabs" id="gtab3">
+      <input type="radio" name="galeria-tabs" id="gtab4">
+      <input type="radio" name="galeria-tabs" id="gtab5">
+
+      <!-- Navegación de pestañas -->
+      <div class="tabs-nav">
+        <label for="gtab1" class="tab-label">
+          <span class="tab-text">Todos</span>
+        </label>
+        <label for="gtab2" class="tab-label">
+          <span class="tab-text">Mascotas</span>
+        </label>
+        <label for="gtab3" class="tab-label">
+          <span class="tab-text">Familia</span>
+        </label>
+        <label for="gtab4" class="tab-label">
+          <span class="tab-text">Paisajes</span>
+        </label>
+        <label for="gtab5" class="tab-label">
+          <span class="tab-text">Atardecer</span>
+        </label>
       </div>
 
-      <!-- Grid de favoritos -->
-      <div class="fav-grid">
-        
-        <!-- Item 1 -->
-        <div class="fav-card">
-          <div class="heart-icon">♥</div>
-          <img src="https://picsum.photos/id/17/400/300" alt="Arquitectura">
-          <div class="fav-info">
-            <h4>Arquitectura Moderna</h4>
-            <span class="fav-categoria">️ Urbano</span>
+      <!-- Contenido que se desplaza por pestaña -->
+      <div class="tabs-content">
+
+        <!-- Panel 1: Todos -->
+        <div class="tab-panel gallery-panel" id="gpanel1">
+          <div class="fav-grid">
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://picsum.photos/id/237/400/300" alt="Mejor Amigo">
+              <div class="fav-info">
+                <h4>Mejor Amigo</h4>
+                <span class="fav-categoria">Mascotas</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=400" alt="Momento Familiar">
+              <div class="fav-info">
+                <h4>Momento Familiar</h4>
+                <span class="fav-categoria">Familia</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://picsum.photos/id/28/400/300" alt="Paisaje Sereno">
+              <div class="fav-info">
+                <h4>Paisaje Sereno</h4>
+                <span class="fav-categoria">Paisajes</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=400" alt="Atardecer Dorado">
+              <div class="fav-info">
+                <h4>Atardecer Dorado</h4>
+                <span class="fav-categoria">Atardecer</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400" alt="Mirada Curiosa">
+              <div class="fav-info">
+                <h4>Mirada Curiosa</h4>
+                <span class="fav-categoria">Mascotas</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400" alt="Cumbres Nevadas">
+              <div class="fav-info">
+                <h4>Cumbres Nevadas</h4>
+                <span class="fav-categoria">Paisajes</span>
+              </div>
+            </div>
           </div>
-          
         </div>
 
-        <!-- Item 2 -->
-        <div class="fav-card">
-          <div class="heart-icon">♥</div>
-          <img src="https://picsum.photos/id/18/400/300" alt="Luces Nocturnas">
-          <div class="fav-info">
-            <h4>Luces Nocturnas</h4>
-          
-            <span class="fav-categoria">Ciudad</span>
+        <!-- Panel 2: Puro Mascotas -->
+        <div class="tab-panel gallery-panel" id="gpanel2">
+          <div class="fav-grid">
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://picsum.photos/id/237/400/300" alt="Mejor Amigo">
+              <div class="fav-info">
+                <h4>Mejor Amigo</h4>
+                <span class="fav-categoria">Mascotas</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400" alt="Mirada Curiosa">
+              <div class="fav-info">
+                <h4>Mirada Curiosa</h4>
+                <span class="fav-categoria">Mascotas</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400" alt="Cachorro Juguetón">
+              <div class="fav-info">
+                <h4>Cachorro Juguetón</h4>
+                <span class="fav-categoria">Mascotas</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=400" alt="Paseo en el Parque">
+              <div class="fav-info">
+                <h4>Paseo en el Parque</h4>
+                <span class="fav-categoria">Mascotas</span>
+              </div>
+            </div>
           </div>
-          
         </div>
 
-        <!-- Item 3 -->
-        <div class="fav-card">
-          <div class="heart-icon">♥</div>
-          <img src="https://picsum.photos/id/28/400/300" alt="Paisaje Sereno">
-          <div class="fav-info">
-            <h4>Paisaje Sereno</h4>
-          
-            <span class="fav-categoria"> Naturaleza</span>
+        <!-- Panel 3: Puro Familia -->
+        <div class="tab-panel gallery-panel" id="gpanel3">
+          <div class="fav-grid">
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=400" alt="Momento Familiar">
+              <div class="fav-info">
+                <h4>Momento Familiar</h4>
+                <span class="fav-categoria">Familia</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=400" alt="Abrazo en Casa">
+              <div class="fav-info">
+                <h4>Abrazo en Casa</h4>
+                <span class="fav-categoria">Familia</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=400" alt="Tarde de Risas">
+              <div class="fav-info">
+                <h4>Tarde de Risas</h4>
+                <span class="fav-categoria">Familia</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=400" alt="Primeros Pasos">
+              <div class="fav-info">
+                <h4>Primeros Pasos</h4>
+                <span class="fav-categoria">Familia</span>
+              </div>
+            </div>
           </div>
-          
         </div>
 
-        <!-- Item 4 -->
-        <div class="fav-card">
-          <div class="heart-icon">♥</div>
-          <img src="https://picsum.photos/id/36/400/300" alt="Amanecer">
-          <div class="fav-info">
-            <h4>Amanecer Dorado</h4>
-            <span> Añadido hace 2 semanas</span>
-            <span class="fav-categoria"> Atardecer</span>
+        <!-- Panel 4: Puro Paisajes -->
+        <div class="tab-panel gallery-panel" id="gpanel4">
+          <div class="fav-grid">
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://picsum.photos/id/28/400/300" alt="Paisaje Sereno">
+              <div class="fav-info">
+                <h4>Paisaje Sereno</h4>
+                <span class="fav-categoria">Paisajes</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400" alt="Cumbres Nevadas">
+              <div class="fav-info">
+                <h4>Cumbres Nevadas</h4>
+                <span class="fav-categoria">Paisajes</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=400" alt="Lago Espejo">
+              <div class="fav-info">
+                <h4>Lago Espejo</h4>
+                <span class="fav-categoria">Paisajes</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=400" alt="Cascada Oculta">
+              <div class="fav-info">
+                <h4>Cascada Oculta</h4>
+                <span class="fav-categoria">Paisajes</span>
+              </div>
+            </div>
           </div>
-          
         </div>
 
-        <!-- Item 5 -->
-        <div class="fav-card">
-          <div class="heart-icon">♥</div>
-          <img src="https://picsum.photos/id/237/400/300" alt="Mascota">
-          <div class="fav-info">
-            <h4>Mejor Amigo</h4>
-            
-            <span class="fav-categoria"> Mascotas</span>
-          </div>
-          
-        </div>
+        <!-- Panel 5: Puro Atardecer -->
+        <div class="tab-panel gallery-panel" id="gpanel5">
+          <div class="fav-grid">
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=400" alt="Atardecer Dorado">
+              <div class="fav-info">
+                <h4>Atardecer Dorado</h4>
+                <span class="fav-categoria">Atardecer</span>
+              </div>
+            </div>
 
-        <!-- Item 6 -->
-        <div class="fav-card">
-          <div class="heart-icon">♥</div>
-          <img src="https://picsum.photos/id/1005/400/300" alt="Familia">
-          <div class="fav-info">
-            <h4>Momento Familiar</h4>
-           
-            <span class="fav-categoria"> Familia</span>
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=400" alt="Horizonte en el Mar">
+              <div class="fav-info">
+                <h4>Horizonte en el Mar</h4>
+                <span class="fav-categoria">Atardecer</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400" alt="Olas al Caer el Sol">
+              <div class="fav-info">
+                <h4>Olas al Caer el Sol</h4>
+                <span class="fav-categoria">Atardecer</span>
+              </div>
+            </div>
+
+            <div class="fav-card">
+              <div class="heart-icon">♥</div>
+              <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=400" alt="Cielo Naranja">
+              <div class="fav-info">
+                <h4>Cielo Naranja</h4>
+                <span class="fav-categoria">Atardecer</span>
+              </div>
+            </div>
           </div>
-         
         </div>
 
       </div>
-
-      <!-- Resumen -->
-      <div class="favoritos-resumen">
-        <p> Tienes <strong>6 fotos</strong> en favoritos</p>
-      </div>
-
     </div>
   </section>
 
   <!-- BOTÓN VOLVER -->
   <a href="servicio.html" class="btn-back">← Volver a Servicios</a>
+
+ <section id="contacto" class="contacto-section">
+  <div class="contenido-inner">
+    <h2>Contáctanos</h2>
+    <p style="color: #cbd5e1; margin-bottom: 30px;">¿Quieres cotizar una sesión o resolver alguna duda? Escríbenos.</p>
+    
+    <form id="form-contacto" class="contact-form">
+      <div class="form-group">
+        <input type="text" id="contacto-nombre" name="nombre" placeholder="Tu Nombre Completo" required>
+      </div>
+      <div class="form-group">
+        <input type="email" id="contacto-correo" name="correo" placeholder="Tu Correo Electrónico" required>
+      </div>
+      <div class="form-group">
+        <input type="tel" id="contacto-telefono" name="telefono" placeholder="Tu Teléfono o WhatsApp (opcional)">
+      </div>
+      <div class="form-group">
+        <select id="contacto-asunto" name="asunto" required>
+          <option value="" disabled selected>¿En qué podemos ayudarte?</option>
+          <option value="cotizacion">Cotización de evento (Boda, XV Años, Bautizo...)</option>
+          <option value="sesion">Información sobre sesión fotográfica</option>
+          <option value="disponibilidad">Consultar disponibilidad de fecha</option>
+          <option value="duda">Duda general o sugerencia</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <textarea id="contacto-mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu evento, fecha aproximada o tus dudas..." required></textarea>
+      </div>
+      <button type="submit" class="btn-submit">Enviar Mensaje</button>
+      <p id="contacto-estado" style="margin-top: 15px; text-align: center; font-weight: 600;"></p>
+    </form>
+  </div>
+  <section id="ubicacion" class="ubicacion-section" style="padding: 50px 20px; background: #f8fafc; text-align: center;">
+  <div class="contenido-inner" style="max-width: 900px; margin: 0 auto;">
+    <h2 style="color: #0f172a; margin-bottom: 10px;">Nuestra Ubicación</h2>
+    <p style="color: #475569; margin-bottom: 25px;">Visítanos en nuestro estudio fotográfico para sesiones y asesorías personalizadas.</p>
+
+    <div style="background: #ffffff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); text-align: left; display: flex; flex-wrap: wrap; gap: 20px; align-items: center;">
+      <div style="flex: 1; min-width: 260px;">
+        <h3 style="color: #1d63b8; margin-bottom: 10px;">Estudio Galería Secreta</h3>
+        <p style="color: #334155; margin-bottom: 8px;"><strong>Dirección:</strong> Av. Morelos #245, Col. Centro, Zacapu, Michoacán.</p>
+        <p style="color: #334155; margin-bottom: 8px;"><strong>Horario:</strong> Lunes a Sábado de 10:00 a.m. a 7:00 p.m.</p>
+        <p style="color: #334155;"><strong>Teléfono / WhatsApp:</strong> (436) 123-4567</p>
+      </div>
+
+      <div style="flex: 1.3; min-width: 280px;">
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-101.805%2C19.805%2C-101.775%2C19.825&amp;layer=mapnik&amp;marker=19.815%2C-101.790"
+          style="width: 100%; height: 220px; border: 1px solid #cbd5e1; border-radius: 8px;"
+          loading="lazy"
+          title="Mapa de ubicación Galería Secreta en Zacapu, Michoacán">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</section>
 
   <!-- FOOTER -->
   <footer class="site-footer">
@@ -139,51 +356,18 @@
       <p>Compartiendo los mejores momentos del mundo, una foto a la vez.</p>
       
       <div class="social-links">
-        <a href="#" target="_blank"> Facebook</a>
-        <a href="#" target="_blank"> Instagram</a>
-        <a href="#" target="_blank"> Twitter</a>
-        <a href="#" target="_blank"> Email</a>
+        <a href="#" target="_blank">Facebook</a>
+        <a href="#" target="_blank">Instagram</a>
+        <a href="#" target="_blank">Twitter</a>
+        <a href="#" target="_blank">Email</a>
       </div>
     </div>
-     <!-- SECCIÓN DE CONTACTO -->
-<section id="contacto" class="contacto-section">
-    <div class="contenido-inner">
-        <h2>Contáctanos</h2>
-        <p style="color: #cbd5e1; margin-bottom: 30px;">¿Tienes dudas, cotizaciones o sugerencias? Escríbenos.</p>
-        
-        <form id="form-contacto" class="contact-form">
-            <div class="form-group">
-                <input type="text" id="contacto-nombre" name="nombre" placeholder="Tu Nombre" required>
-            </div>
-            <div class="form-group">
-                <input type="text" id="contacto-apellidos" name="apellidos" placeholder="Tus Apellidos" required>
-            </div>
-            <div class="form-group">
-                <select id="contacto-ocupacion" name="ocupacion" required>
-                    <option value="" disabled selected>Selecciona tu ocupación</option>
-                    <option value="estudiante">Estudiante</option>
-                    <option value="hogar">Del Hogar</option>
-                    <option value="inversionista">Inversionista</option>
-                    <option value="fotografo">Fotógrafo</option>
-                    <option value="otro">Otro</option>
-                </select>
-            </div>
-            <div class="form-group">
-                <input type="email" id="contacto-correo" name="correo" placeholder="Tu Correo Electrónico" required>
-            </div>
-            <div class="form-group">
-                <textarea id="contacto-mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje" required></textarea>
-            </div>
-            <button type="submit" class="btn-submit">Enviar Mensaje</button>
-            <p id="contacto-estado" style="margin-top: 15px; text-align: center; font-weight: 600;"></p>
-        </form>
-    </div>
-</section>
+
     <div class="footer-bottom">
-      <p>&copy; 2024 Galería Secreta. Todos los derechos reservados.</p>
-      <p>Desarrollado por <strong></strong></p>
+      <p>&copy; 2026 Galería Secreta. Todos los derechos reservados.</p>
+      <p>Desarrollado por <strong>Maritza Contreras Salguero</strong></p>
     </div>
   </footer>
-
+  <script src="./js/contacto.js"></script>
 </body>
 </html>
